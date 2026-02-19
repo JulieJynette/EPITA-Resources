@@ -1,6 +1,6 @@
 # EPITA-Resources
 
-This is the database for materials during my study (2022.03-2023.09) in EPITA in major:Artificial Intelligence for Marketing Strategy. It includes slides (majority), works (in-class and off-class), final projects/evaluations and also timetable for the whole year, etc. 
+This is the database for materials during my study (2022.03-2025.09) in EPITA in major:Artificial Intelligence for Marketing Strategy. It includes slides (majority), works (in-class and off-class), final projects/evaluations and also timetable for the whole year, etc. 
 
 Please use these works just as an example, don't copy it directly because this is not good for your study.
 
